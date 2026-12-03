@@ -588,8 +588,8 @@ footer a{color:var(--ink-dark-soft)}
 .auto{scroll-snap-type:none!important}
 .auto>*{scroll-snap-align:none}
 /* ===== Oferta da faixa (Black em nov/2026, preço de 2026 em dez/2026) ===== */
-.bf-bar{background:#E9C46A;color:#0B0B0B;border-bottom:1.5px solid #0B0B0B;text-align:center;font-size:13px;font-weight:800;letter-spacing:.06em;padding:10px max(16px,env(safe-area-inset-left,0px));line-height:1.35}
-.bf-bar a{color:#0B0B0B;text-decoration:underline;text-underline-offset:3px}
+.bf-bar{background:#CDEFFC;color:#0B2A3C;border-bottom:1.5px solid #0B2A3C;text-align:center;font-size:13px;font-weight:800;letter-spacing:.06em;padding:10px max(16px,env(safe-area-inset-left,0px));line-height:1.35}
+.bf-bar a{color:#0B2A3C;text-decoration:underline;text-underline-offset:3px}
 .bf-bar [data-falta]{white-space:nowrap}
 .hero-bf{display:inline-block;background:rgba(214,51,108,.18);border:1px solid rgba(240,101,149,.5);color:#fff;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;border-radius:999px;padding:7px 16px;margin-bottom:16px}
 .bonus-pill{display:flex;gap:10px;align-items:center;background:#E7F5EF;border:1px solid rgba(43,138,110,.35);color:#1F6B55;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.4;margin:14px 0 6px}
@@ -600,12 +600,12 @@ footer a{color:var(--ink-dark-soft)}
 .mensal-link{text-align:center;margin-top:26px;font-size:14px;color:var(--ink-dark-soft)}
 .mensal-link a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .urgencia [data-falta]{font-weight:800;color:#fff}
-.plan .badge.bf{background:#E9C46A;color:#0B0B0B;border:1.5px solid #E9C46A;box-shadow:0 6px 18px rgba(233,196,106,.28);letter-spacing:.12em}
-.plan .badge.bf span{color:#0B0B0B}
+.plan .badge.bf{background:#CDEFFC;color:#0B2A3C;border:1.5px solid #CDEFFC;box-shadow:0 6px 18px rgba(154,215,242,.28);letter-spacing:.12em}
+.plan .badge.bf span{color:#0B2A3C}
 @media(max-width:400px){.plan .badge.bf{white-space:nowrap;font-size:10.5px;letter-spacing:.08em;padding:7px 13px;left:20px}}
 
-/* ===== Camada premium (preto + dourado só em cima do preto; botões seguem rosa). Dez/2026: o amarelo da Black virou dourado ===== */
-:root{--bf-y:#E9C46A;--bf-y-soft:#F7E6B5;--bf-k:#0B0B0B}
+/* ===== Camada premium (preto + cor da oferta só em cima do preto; botões seguem rosa). Black: amarelo · dez/2026: gelo ===== */
+:root{--bf-y:#CDEFFC;--bf-y-soft:#F4FCFF;--bf-k:#0B2A3C}
 
 /* 1 · faixa do topo em letreiro */
 .bf-bar{display:block;padding:0;overflow:hidden;white-space:nowrap}
@@ -618,7 +618,7 @@ footer a{color:var(--ink-dark-soft)}
 
 /* 2 · selo giratório no ícone do hero */
 .bf-seal{position:absolute;right:-6%;bottom:-4%;width:42%;aspect-ratio:1/1;z-index:3;pointer-events:none;
-  filter:drop-shadow(0 10px 22px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(233,196,106,.18))}
+  filter:drop-shadow(0 10px 22px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(154,215,242,.18))}
 .hero-icon .bf-seal svg{width:100%;height:100%}
 .bf-seal .ring{transform-origin:50px 50px;animation:bfSpin 16s linear infinite}
 .bf-seal text{font-family:var(--font-b);font-weight:800;font-size:9.6px;fill:var(--bf-k)}
@@ -626,9 +626,9 @@ footer a{color:var(--ink-dark-soft)}
 @keyframes bfSpin{to{transform:rotate(360deg)}}
 
 /* 3 · pílula do hero com ponto "ao vivo" */
-.hero-bf{display:inline-flex;align-items:center;gap:9px;background:var(--bf-y);border-color:var(--bf-y);color:var(--bf-k);box-shadow:0 0 0 4px rgba(233,196,106,.06),0 8px 22px rgba(233,196,106,.12)}
-.hero-bf::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--bf-k);box-shadow:0 0 0 0 rgba(11,11,11,.6);animation:bfPing 1.8s ease-out infinite}
-@keyframes bfPing{0%{box-shadow:0 0 0 0 rgba(11,11,11,.55)}80%,100%{box-shadow:0 0 0 8px rgba(11,11,11,0)}}
+.hero-bf{display:inline-flex;align-items:center;gap:9px;background:var(--bf-y);border-color:var(--bf-y);color:var(--bf-k);box-shadow:0 0 0 4px rgba(154,215,242,.06),0 8px 22px rgba(154,215,242,.12)}
+.hero-bf::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--bf-k);box-shadow:0 0 0 0 rgba(11,42,60,.6);animation:bfPing 1.8s ease-out infinite}
+@keyframes bfPing{0%{box-shadow:0 0 0 0 rgba(11,42,60,.55)}80%,100%{box-shadow:0 0 0 8px rgba(11,42,60,0)}}
 
 /* 4 · fita inclinada entre depoimentos e preço */
 .bf-tape-wrap{position:relative;z-index:5;height:72px;margin:-36px 0;overflow:hidden;pointer-events:none}
@@ -645,22 +645,22 @@ footer a{color:var(--ink-dark-soft)}
 .bf-clock .lbl{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--bf-y)}
 .bf-clock .cells{display:flex;gap:8px}
 .bf-clock .cell{min-width:64px;background:var(--bf-y);border:1px solid var(--bf-y);border-radius:14px;
-  padding:10px 8px 8px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 24px rgba(233,196,106,.18);overflow:hidden}
+  padding:10px 8px 8px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 24px rgba(154,215,242,.18);overflow:hidden}
 .bf-clock .cell b{display:block;font-family:var(--font-d);font-weight:600;font-size:30px;line-height:1;color:var(--bf-k);font-variant-numeric:tabular-nums}
 .bf-clock .cell b.tick{animation:bfTick .38s var(--ease-out)}
-.bf-clock .cell i{display:block;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(11,11,11,.7);margin-top:6px}
+.bf-clock .cell i{display:block;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(11,42,60,.7);margin-top:6px}
 .bf-clock .acabou{display:none;font-weight:800;color:#fff}
 .bf-clock.fim .cells{display:none}
 .bf-clock.fim .acabou{display:block}
 @keyframes bfTick{from{transform:translateY(-35%);opacity:.2}to{transform:none;opacity:1}}
 @media(max-width:380px){.bf-clock .cell{min-width:56px}.bf-clock .cell b{font-size:26px}}
 
-/* 6 · card do anual com borda de luz dourada */
+/* 6 · card do anual com borda de luz (gelo em dez/2026) */
 @property --bfa{syntax:"<angle>";inherits:false;initial-value:0deg}
-.plan.anual{border-color:transparent;box-shadow:0 22px 60px -12px rgba(233,196,106,.24),0 18px 48px rgba(0,0,0,.35)}
+.plan.anual{border-color:transparent;box-shadow:0 22px 60px -12px rgba(154,215,242,.24),0 18px 48px rgba(0,0,0,.35)}
 .plan.anual::before{
   content:"";position:absolute;inset:-3px;border-radius:27px;padding:2px;pointer-events:none;
-  background:conic-gradient(from var(--bfa),rgba(233,196,106,.28) 0deg,rgba(233,196,106,.28) 230deg,var(--bf-y) 290deg,var(--bf-y-soft) 315deg,var(--bf-y) 340deg,rgba(233,196,106,.28) 360deg);
+  background:conic-gradient(from var(--bfa),rgba(154,215,242,.28) 0deg,rgba(154,215,242,.28) 230deg,var(--bf-y) 290deg,var(--bf-y-soft) 315deg,var(--bf-y) 340deg,rgba(154,215,242,.28) 360deg);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
   mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
   animation:bfBeam 5s linear infinite;
@@ -719,6 +719,64 @@ footer a{color:var(--ink-dark-soft)}
 @media (prefers-reduced-motion:reduce){
   .bf-bar .bf-track,.bf-tape .bf-track,.bf-seal .ring,.hero-bf::before,.plan.anual::before,.bf-clock .cell b.tick,.rv.in .badge.bf::after,.dm-n.tick{animation:none!important}
 }
+/* ===== Tema gelo (dez/2026, "congela o preço"): o dourado vira azul-gelo, vidro fosco e neve leve.
+   Botões seguem rosa (marca). Tudo some com "reduzir movimento". ===== */
+:root{--gelo-1:#EAF8FE;--gelo-2:#CDEFFC;--gelo-3:#9AD7F2;--gelo-4:#5FB6DE;--gelo-k:#0B2A3C}
+/* faixas do topo e fita: gelo com reflexo correndo */
+.bf-bar,.bf-tape{background:linear-gradient(100deg,var(--gelo-2) 0%,var(--gelo-1) 22%,var(--gelo-2) 44%,#B4E4F8 70%,var(--gelo-1) 100%)!important;border-color:rgba(11,42,60,.55)!important}
+.bf-bar .bf-grp>span::after,.bf-tape .bf-grp>span::after{content:"❄\FE0E";opacity:.6}
+/* destaque do título: letra de gelo com um brilho passando */
+.hero-copy h1 em{color:transparent;-webkit-text-fill-color:transparent;
+  background:linear-gradient(100deg,var(--gelo-3) 0%,var(--gelo-1) 30%,#fff 38%,var(--gelo-2) 46%,var(--gelo-3) 70%,var(--gelo-1) 100%);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 0 18px rgba(154,215,242,.35));animation:geloBrilho 7s ease-in-out infinite}
+.hero-copy h1 em path{stroke:var(--gelo-3)}
+@keyframes geloBrilho{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+/* luz do hero e do fechamento: um sopro azul junto do rosa */
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:radial-gradient(40% 36% at 74% 40%,rgba(154,215,242,.16),transparent 70%),radial-gradient(60% 30% at 20% 0%,rgba(205,239,252,.08),transparent 70%)}
+.final::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(45% 38% at 50% 0%,rgba(154,215,242,.14),transparent 70%)}
+/* neve: duas camadas de pontos que descem devagar (transform, sem repintar) */
+.neve{position:absolute;left:0;right:0;top:0;bottom:0;overflow:hidden;pointer-events:none;z-index:1}
+.neve::before,.neve::after{content:"";position:absolute;left:0;right:0;top:-260px;height:calc(100% + 260px);
+  background-image:radial-gradient(1.6px 1.6px at 12% 18%,rgba(255,255,255,.75),transparent 60%),radial-gradient(1.2px 1.2px at 38% 62%,rgba(234,248,254,.6),transparent 60%),radial-gradient(2px 2px at 64% 34%,rgba(255,255,255,.55),transparent 60%),radial-gradient(1.3px 1.3px at 86% 78%,rgba(205,239,252,.65),transparent 60%),radial-gradient(1px 1px at 52% 90%,rgba(255,255,255,.5),transparent 60%);
+  background-size:260px 260px;animation:neveCai 26s linear infinite}
+.neve::after{top:-180px;height:calc(100% + 180px);background-size:180px 180px;opacity:.55;animation-duration:40s;filter:blur(.4px)}
+@keyframes neveCai{to{transform:translateY(260px)}}
+.neve::after{animation-name:neveCai2}
+@keyframes neveCai2{to{transform:translateY(180px)}}
+/* selo do ícone */
+.bf-seal{filter:drop-shadow(0 10px 22px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(154,215,242,.35))}
+.bf-seal svg>circle:first-of-type{fill:var(--gelo-2);stroke:var(--gelo-k)}
+.bf-seal text,.bf-seal .mid{fill:var(--gelo-k)}
+/* pílula do hero e selo do card: vidro gelado */
+.hero-bf{background:linear-gradient(135deg,var(--gelo-1),var(--gelo-2) 60%,#B4E4F8);border-color:rgba(255,255,255,.7);color:var(--gelo-k);
+  box-shadow:0 0 0 4px rgba(154,215,242,.08),0 8px 26px rgba(154,215,242,.22),inset 0 1px 0 #fff}
+.hero-bf::before{background:var(--gelo-4)}
+.plan .badge.bf{background:linear-gradient(135deg,var(--gelo-1),var(--gelo-2) 55%,#B4E4F8);border-color:rgba(255,255,255,.8);color:var(--gelo-k);box-shadow:0 6px 20px rgba(95,182,222,.3),inset 0 1px 0 #fff}
+.plan .badge.bf span{color:var(--gelo-k)}
+/* contagem em blocos de gelo: vidro fosco com cristais finos */
+.bf-clock .lbl{color:var(--gelo-2)}
+.bf-clock .cell{border:1px solid rgba(255,255,255,.75);
+  background:repeating-linear-gradient(60deg,rgba(255,255,255,.0) 0 7px,rgba(255,255,255,.22) 7px 8px),repeating-linear-gradient(-60deg,rgba(255,255,255,0) 0 9px,rgba(255,255,255,.16) 9px 10px),linear-gradient(165deg,#F4FCFF 0%,var(--gelo-2) 45%,var(--gelo-3) 100%);
+  box-shadow:inset 0 1px 0 #fff,inset 0 -6px 14px rgba(95,182,222,.35),0 10px 28px rgba(95,182,222,.28)}
+.bf-clock .cell b{color:var(--gelo-k)}
+.bf-clock .cell i{color:rgba(11,42,60,.7)}
+/* card do anual: borda de luz gelada e geada nos cantos */
+.plan.anual{box-shadow:0 22px 60px -12px rgba(154,215,242,.32),0 18px 48px rgba(0,0,0,.35)}
+.plan.anual::before{background:conic-gradient(from var(--bfa),rgba(154,215,242,.3) 0deg,rgba(154,215,242,.3) 230deg,var(--gelo-3) 290deg,#fff 315deg,var(--gelo-3) 340deg,rgba(154,215,242,.3) 360deg)}
+.plan.anual{background-image:radial-gradient(120px 90px at 0 0,rgba(205,239,252,.55),transparent 70%),radial-gradient(140px 100px at 100% 100%,rgba(205,239,252,.45),transparent 70%)}
+/* aviso "preço congelado" no card */
+.bonus-pill{background:linear-gradient(135deg,#F2FBFF,#E1F4FC);border-color:rgba(95,182,222,.45);color:#1C5A78}
+.bonus-pill b{color:var(--gelo-k)}
+/* barra fixa do celular */
+.sticky-cta{background:linear-gradient(100deg,var(--gelo-2),var(--gelo-1) 50%,#B4E4F8);border-top-color:rgba(11,42,60,.5)}
+.sticky-cta .p,.sticky-cta .p b{color:var(--gelo-k)}
+.sticky-cta .btn{background:var(--gelo-k);color:var(--gelo-1)}
+.plan .dia{background:linear-gradient(135deg,#F2FBFF,#E1F4FC);color:#1C5A78;border:1px solid rgba(95,182,222,.35)}
+.final h2 em{color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(100deg,var(--gelo-3),var(--gelo-1) 35%,#fff 42%,var(--gelo-2) 55%,var(--gelo-3));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 16px rgba(154,215,242,.3))}
+@media (prefers-reduced-motion:reduce){.hero-copy h1 em,.neve::before,.neve::after{animation:none!important}}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}.feat .ic{opacity:1;transform:none}</style></noscript>
 </head>
@@ -730,6 +788,7 @@ footer a{color:var(--ink-dark-soft)}
 </span></a>
 
 <header class="hero">
+  <div class="neve" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <div class="hero-top hero-anim d1">
       <span class="brand">
@@ -752,7 +811,7 @@ footer a{color:var(--ink-dark-soft)}
         <div class="hero-media-mobile hero-anim d4">
           <div class="hero-icon" data-lottie="img/hero-icon.json">
             <img class="hero-icon-poster" src="img/hero-icon-poster.webp" alt="Ícone do app LIFE, por Paloma Moraes" fetchpriority="high" width="600" height="600">
-            <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#E9C46A" stroke="#0B0B0B" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,11,11,.35)" stroke-width=".8"/><defs><path id="bfArcM" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcM" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
+            <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcM" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcM" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
           </div>
         </div>
         <p class="sub hero-anim d5">Em 2027 o LIFE sobe de preço. Quem entra agora <strong>paga o valor de hoje o ano inteiro</strong>: aulas toda semana, treinos por nível e planos alimentares calculados por objetivo, com a Paloma e o Time LIFE do seu lado. E chega em janeiro com tudo pronto.</p>
@@ -770,7 +829,7 @@ footer a{color:var(--ink-dark-soft)}
       <div class="hero-photo hero-anim d3">
         <div class="hero-icon" data-lottie="img/hero-icon.json">
           <img class="hero-icon-poster" src="img/hero-icon-poster.webp" alt="Ícone do app LIFE, por Paloma Moraes" fetchpriority="high" width="600" height="600">
-          <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#E9C46A" stroke="#0B0B0B" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,11,11,.35)" stroke-width=".8"/><defs><path id="bfArcD" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcD" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
+          <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcD" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcD" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
         </div>
       </div>
     </div>
@@ -997,11 +1056,11 @@ footer a{color:var(--ink-dark-soft)}
 
     <div class="plans">
       <div class="plan anual rv">
-        <span class="badge bf"><span aria-hidden="true">✦</span> preço de 2026 · a melhor escolha</span>
+        <span class="badge bf"><span aria-hidden="true">❄</span> preço de 2026 · a melhor escolha</span>
         <p class="tipo">Anual · 1 ano de acesso</p>
         <p class="preco-num">R$&nbsp;49,90<small style="font-size:.42em;font-weight:500;opacity:.7">/mês</small></p>
         <p class="preco-sub">12x no cartão, ou R$ 598,80 à vista no Pix</p>
-        <div class="bonus-pill"><span class="gift" aria-hidden="true">🔒</span><span><b>Preço congelado.</b> Em 2027 o LIFE sobe, e você segue pagando o valor de hoje até o fim do seu plano.</span></div>
+        <div class="bonus-pill"><span class="gift" aria-hidden="true">❄️</span><span><b>Preço congelado.</b> Em 2027 o LIFE sobe, e você segue pagando o valor de hoje até o fim do seu plano.</span></div>
         <span class="dia"><span class="dia-conta">R$ 598,80 ÷ 365 dias</span> <span class="dia-res">= R$ 1,64 por dia</span></span>
         <ul>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do LIFE por 1 ano:</strong> aulas semanais, +100 gravadas, 12 módulos, planos alimentares, receitas e comunidade</span></li>
@@ -1066,6 +1125,7 @@ footer a{color:var(--ink-dark-soft)}
 </section>
 
 <section class="final">
+  <div class="neve" aria-hidden="true"></div>
   <div class="wrap">
     <img class="bfly rv" src="https://palomamoraesnutri.com.br/wp-content/uploads/2024/02/Simbolo-sem-fundo-Life-metodo-plm.png" alt="" width="64" height="64">
     <h2 class="rv">Chegue em janeiro com <em>tudo pronto</em>.</h2>
@@ -1147,7 +1207,7 @@ footer a{color:var(--ink-dark-soft)}
   var foraIO = new IntersectionObserver(function(es){
     es.forEach(function(e){ e.target.classList.toggle('fora', !e.isIntersecting); });
   });
-  document.querySelectorAll('.bf-bar, .bf-tape-wrap, .bf-seal, .plan.anual, .hero-bf').forEach(function(el){ foraIO.observe(el); });
+  document.querySelectorAll('.bf-bar, .bf-tape-wrap, .bf-seal, .plan.anual, .hero-bf, .neve, .hero-copy h1 em').forEach(function(el){ foraIO.observe(el); });
 
   var sticky = document.getElementById('stickyCta');
   var hero = document.querySelector('.hero');
