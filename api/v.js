@@ -25,7 +25,8 @@ async function token() {
 }
 
 const curto = (v, n = 120) => String(v == null ? '' : v).slice(0, n);
-const EVENTOS = { visita: 'visita', clique: 'clique' };
+// voltou/ajuda_*/duvida_clique: EXP-018 (ajuda no pagamento, 09/12/2026)
+const EVENTOS = { visita: 'visita', clique: 'clique', voltou: 'voltou do checkout', ajuda_vista: 'ajuda: viu', ajuda_clique: 'ajuda: clicou', duvida_clique: 'dúvida: WhatsApp' };
 
 function origem(d, ua) {
   if (d.us) return 'etiqueta: ' + curto(d.us, 40);
