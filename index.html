@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>LIFE | Entra em dezembro e congela R$ 49,90 por mês</title>
 <meta property="og:title" content="LIFE: entra em dezembro e congela R$ 49,90 por mês">
-<meta property="og:description" content="Em 2027 o LIFE sobe de preço. Quem entra até 31/12 fica com o valor de hoje: aulas, dieta e treino personalizados com a Paloma Moraes.">
+<meta property="og:description" content="Em 2027 o LIFE sobe de preço. Quem entra até 31/12 fica com o valor de hoje: aulas, dieta e treino personalizados com a Paloma Moraes e o Time LIFE.">
 <meta name="description" content="Em 2027 o LIFE sobe de preço. Quem entra em dezembro congela R$ 49,90 por mês: aulas, dieta e treino personalizados. 7 dias de garantia. Só até 31/12.">
 <link rel="icon" type="image/png" href="https://palomamoraesnutri.com.br/wp-content/uploads/2024/03/cropped-Logotipo-principal-sem-fundo-Life-metodo-plm-192x192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -499,6 +499,16 @@ footer a{color:var(--ink-dark-soft)}
   .auth-photo{flex:0 0 300px;max-width:300px;margin:0}
   .auth-copy{flex:1}
 }
+/* responsáveis técnicas (CRN e CREF em destaque, pedido do CRN em 21/12/2026) */
+.equipe-tecnica{background:var(--bg)}
+.equipe-intro{color:var(--ink-soft);max-width:640px;margin-bottom:26px}
+.equipe-grid{display:grid;gap:16px}
+.resp-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:26px 24px;display:flex;flex-direction:column;gap:8px}
+.resp-papel{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pink-deep)}
+.resp-nome{font-family:var(--font-d);font-weight:600;font-size:clamp(26px,4.2vw,36px);line-height:1.1;color:var(--ink)}
+.resp-registro{font-size:clamp(18px,2.6vw,22px);font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+@media(min-width:760px){.equipe-grid{grid-template-columns:1fr 1fr;gap:22px}.resp-card{padding:32px 30px}}
+
 
 
 /* urgência + garantia no card + empurrão do mensal */
@@ -1017,21 +1027,41 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 <section class="autoridade" id="paloma">
   <div class="wrap auth-grid">
     <div class="auth-photo rv">
-      <img src="img/paloma.webp" alt="Paloma Moraes, nutricionista e criadora do LIFE" loading="lazy" width="800" height="1000">
+      <img src="img/paloma.webp" alt="Paloma Moraes, criadora do LIFE e do Método PLM" loading="lazy" width="800" height="1000">
       <span class="tag">Paloma Moraes</span>
     </div>
     <div class="auth-copy">
       <p class="eyebrow rv">quem te guia</p>
       <h2 class="h2 rv">A Paloma vai com você o caminho todo</h2>
-      <p class="rv">Nutricionista e criadora do LIFE, a Paloma construiu o Método PLM pra mulheres cansadas de tentar sozinhas. Hoje ela guia <strong>mais de 3.100 mulheres</strong> dentro do LIFE, todo dia, com a mesma linguagem próxima e sem neura de sempre.</p>
-      <div class="auth-selo rv"><span>nutricionista</span><span>criadora do Método PLM</span><span>+3.100 alunas</span></div>
+      <p class="rv">Criadora do LIFE, a Paloma construiu o Método PLM pra mulheres cansadas de tentar sozinhas. Hoje ela guia <strong>mais de 3.100 mulheres</strong> dentro do LIFE, todo dia, com a mesma linguagem próxima e sem neura de sempre.</p>
+      <div class="auth-selo rv"><span>criadora do Método PLM</span><span>+3.100 alunas</span></div>
       <!-- ===== FOTOS EXTRAS DA PALOMA · img/paloma-02..04.webp (1:1 · 800×800) ===== -->
       <div class="auth-strip rv">
         <span class="slot" data-hint="img/paloma-02.webp&#10;1:1"><img src="img/paloma-02.webp" alt="Paloma Moraes gravando conteúdo para o LIFE" loading="lazy" decoding="async" width="800" height="800" onerror="slotVazio(this)"></span>
-        <span class="slot" data-hint="img/paloma-03.webp&#10;1:1"><img src="img/paloma-03.webp" alt="Paloma Moraes em atendimento" loading="lazy" decoding="async" width="800" height="800" onerror="slotVazio(this)"></span>
+        <span class="slot" data-hint="img/paloma-03.webp&#10;1:1"><img src="img/paloma-03.webp" alt="Paloma Moraes nos bastidores do LIFE" loading="lazy" decoding="async" width="800" height="800" onerror="slotVazio(this)"></span>
         <span class="slot" data-hint="img/paloma-04.webp&#10;1:1"><img src="img/paloma-04.webp" alt="Paloma Moraes com alunas do Time LIFE" loading="lazy" decoding="async" width="800" height="800" onerror="slotVazio(this)"></span>
       </div>
-      <p class="auth-legenda rv">Bastidores: gravação das aulas, atendimento e encontros com o Time LIFE.</p>
+      <p class="auth-legenda rv">Bastidores: gravação das aulas e encontros com o Time LIFE.</p>
+    </div>
+  </div>
+</section>
+
+<section class="equipe-tecnica" id="responsaveis">
+  <div class="wrap">
+    <p class="eyebrow rv">responsáveis técnicas</p>
+    <h2 class="h2 rv">Quem assina a sua dieta e o seu treino</h2>
+    <p class="equipe-intro rv">Todo plano alimentar do LIFE segue as regras da nossa nutricionista responsável. Todo treino segue as regras da nossa profissional de educação física.</p>
+    <div class="equipe-grid">
+      <div class="resp-card rv">
+        <span class="resp-papel">Nutricionista responsável</span>
+        <b class="resp-nome">Beatriz Ossovski Barros</b>
+        <span class="resp-registro">CRN-1/29445/P</span>
+      </div>
+      <div class="resp-card rv">
+        <span class="resp-papel">Profissional de educação física</span>
+        <b class="resp-nome">Thaís Macedo</b>
+        <span class="resp-registro">CREF 012705-G/DF</span>
+      </div>
     </div>
   </div>
 </section>
@@ -1141,7 +1171,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
     <h2 class="h2 rv" style="text-align:center">Ficou alguma dúvida, gata?</h2>
     <div class="faq-list">
       <div class="faq open rv"><button aria-expanded="true">O plano é personalizado?<span class="pm">+</span></button>
-        <div class="resp"><div><p>Sim. Você responde algumas perguntas (objetivo, peso, o que não come, intolerâncias, rotina e onde treina) e o LIFE monta a sua dieta personalizada: o plano do seu objetivo com as trocas, as porções e as calorias ajustadas para você, seguindo as regras da nossa nutricionista. O treino também vem personalizado: a ficha do seu nível, nos dias que você tem, em casa ou na academia. Não é uma consulta individual com agenda: é o método da Paloma ajustado a você na hora, com aulas, comunidade e suporte junto.</p></div></div></div>
+        <div class="resp"><div><p>Sim. Você responde algumas perguntas (objetivo, peso, o que não come, intolerâncias, rotina e onde treina) e o LIFE monta a sua dieta personalizada: o plano do seu objetivo com as trocas, as porções e as calorias ajustadas para você, seguindo as regras da nossa nutricionista responsável, Beatriz Ossovski Barros (CRN-1/29445/P). O treino também vem personalizado, com as regras da Thaís Macedo (CREF 012705-G/DF): a ficha do seu nível, nos dias que você tem, em casa ou na academia. Não é uma consulta individual com agenda: é o método da Paloma ajustado a você na hora, com aulas, comunidade e suporte junto.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">Como sei qual plano seguir?<span class="pm">+</span></button>
         <div class="resp"><div><p>Dentro do app você encontra o plano com o nome do seu objetivo (emagrecimento, falsa magra, bulking, low carb e mais) e aulas que te ajudam a escolher com segurança. E se bater dúvida, o suporte e a comunidade estão lá pra isso.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">Serve pra quem tem rotina corrida?<span class="pm">+</span></button>
@@ -1183,7 +1213,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
   <div class="wrap">
     <span>LIFE · Método PLM · por Paloma Moraes</span>
     <span>Este produto não substitui acompanhamento médico ou nutricional individual.</span>
-    <span class="credenciais" style="font-size:12px;opacity:.7">Nutrição: Beatriz Ossovski Barros, nutricionista CRN-1/29445/P · Treino: Thaís Macedo, personal trainer CREF 012705-G/DF</span>
+    <span class="credenciais" style="font-size:13px">Nutricionista responsável: Beatriz Ossovski Barros, CRN-1/29445/P · Educação física: Thaís Macedo, CREF 012705-G/DF</span>
     <span><a href="https://palomamoraesnutri.com.br" rel="noopener">palomamoraesnutri.com.br</a></span>
     <span style="opacity:.55">Preço de 2026 · válido para quem entrar até 31/12/2026 às 23h59</span>
   </div>
