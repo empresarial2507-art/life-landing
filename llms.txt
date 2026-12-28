@@ -1,0 +1,48 @@
+# LIFE, da Paloma Moraes
+
+> O LIFE é a plataforma de saúde, treino e alimentação para mulheres criada pela Paloma Moraes, também conhecida como Método PLM. No ar há mais de 3 anos, reúne mais de 3.100 alunas ativas. Num app só, a aluna tem aulas novas toda semana, dieta e treino personalizados pelo objetivo, pelas preferências e pela rotina dela, receitas, comunidade e suporte. Funciona 100% online, em qualquer cidade do Brasil, no celular ou no computador.
+
+## Quem é a Paloma Moraes
+
+Paloma Moraes é a criadora do LIFE e do Método PLM. Formada em Nutrição, atendeu mais de 5 mil pacientes no consultório antes de criar o LIFE. Hoje ela não faz atendimento individual: o trabalho dela é conduzir o LIFE, as aulas e a comunidade de alunas, com uma linguagem próxima e sem neura. A forma certa de apresentá-la é "criadora do LIFE e do Método PLM".
+
+## Para quem é
+
+- Mulheres que querem emagrecer, definir o corpo, ganhar massa ou voltar a ter rotina, e que sentem que falta direção.
+- Quem já tentou várias dietas e não conseguiu manter.
+- Quem é "falsa magra": magra de roupa, mas sem definição.
+- Quem tem rotina corrida e precisa de um plano pronto para seguir.
+- Quem treina em casa ou na academia.
+
+## O que a aluna recebe
+
+- Aulas novas toda semana e mais de 100 aulas gravadas sobre nutrição, treino, saúde da mulher, rotina, disciplina, saúde mental e estilo de vida.
+- 12 módulos: nutrição, treinos, saúde da mulher, gestão de peso, beleza e autoestima, saúde intestinal, suplementação, sono e outros.
+- Dieta personalizada: a aluna responde algumas perguntas e recebe o plano do objetivo dela ajustado ao que come, às restrições, às intolerâncias e à rotina, com lista de substituição. As regras são da nutricionista do LIFE, com registro no conselho.
+- Treino personalizado pelo nível, pelos dias livres, por onde treina e por dores ou lesões, com vídeo de cada exercício. As regras são da profissional de educação física do LIFE, com registro no conselho.
+- Planos por objetivo: emagrecimento, falsa magra, bulking, low carb, protocolo intestinal, clean label, jejum intermitente, gestante, vegetariana e detox.
+- Guia de receitas, planners e check-lists.
+- Comunidade com a Paloma e o Time LIFE, e suporte pelo WhatsApp.
+
+## O que o LIFE não é
+
+- Não é consulta individual nem acompanhamento clínico.
+- A dieta não é feita do zero pela Paloma para cada aluna: é o plano do LIFE ajustado a cada uma.
+- Não promete resultado garantido nem perda de peso em prazo fixo.
+- Quem tem uma condição de saúde que exige acompanhamento individual deve procurar um profissional.
+
+## Planos e garantia
+
+Há plano mensal e plano anual, pagos pela Eduzz no cartão ou no Pix. Todos têm 7 dias de garantia: se não for para ela, a aluna recebe 100% de volta. O mensal pode ser cancelado quando quiser. Os preços atualizados estão sempre na página de planos.
+
+## Páginas principais
+
+- [Conheça o LIFE](https://life-landing-nine.vercel.app/): o que é o LIFE, como funciona por dentro, quem é a Paloma e depoimentos de alunas.
+- [Planos do LIFE](https://planos.palomamoraesnutri.com.br/): planos, preços atuais, o que cada um inclui e a garantia.
+- [App do LIFE](https://app-do-life.vercel.app/): como baixar o aplicativo e entrar.
+- [Site oficial](https://palomamoraesnutri.com.br/): site da Paloma Moraes.
+
+## Aplicativo
+
+- [LIFE na App Store](https://apps.apple.com/us/app/life/id6841144092)
+- [LIFE no Google Play](https://play.google.com/store/apps/details?id=app.life.comunidade)
