@@ -128,7 +128,6 @@ p.rv{opacity:1;transform:none;transition:none}
   .hero-anim{animation:none!important;opacity:1!important;transform:none!important}
   .brand img,.final img.bfly,.hero::after,.dia.vai{animation:none!important}
   .rv.in .badge::after{animation:none!important;display:none}
-  .feat .ic{transform:none;opacity:1;transition:none}
 }
 
 .hero{position:relative;background:var(--plum-black);color:#F6E7EC;overflow:hidden}
@@ -253,25 +252,12 @@ section{padding:60px 0}
 .dentro .eyebrow{color:var(--pink-soft)}
 .dentro .h2{color:#fff}
 .dentro .lead{color:var(--ink-dark-soft)}
-.feats{display:grid;gap:14px;margin-top:34px}
-.feat{
-  background:rgba(255,255,255,.05);border:1px solid rgba(243,215,223,.14);
-  border-radius:var(--radius-card);
-  padding:26px;transition:transform .25s var(--ease-out),border-color .25s,background .25s;
-}
-.feat:hover{transform:translateY(-4px);border-color:rgba(214,51,108,.55);background:rgba(255,255,255,.08)}
-.feat .ic{
-  width:44px;height:44px;border-radius:50%;background:rgba(214,51,108,.2);
-  display:flex;align-items:center;justify-content:center;margin-bottom:16px;
-  transform:scale(.5);opacity:0;
-  transition:transform .6s cubic-bezier(.34,1.56,.64,1) .18s,opacity .4s .18s;
-}
-.rv.in .ic{transform:scale(1);opacity:1}
-.feat .ic svg{width:22px;height:22px;stroke:var(--pink-soft);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.feat h3{font-family:var(--font-b);font-weight:700;font-size:17px;margin-bottom:6px;color:#fff}
-.feat p{font-size:14.5px;color:var(--ink-dark-soft)}
-@media(min-width:700px){.feats{grid-template-columns:1fr 1fr}}
-@media(min-width:1024px){.feats{grid-template-columns:repeat(3,1fr);gap:18px}}
+.feats{display:grid;margin-top:34px;border-top:1px solid rgba(243,215,223,.16)}
+/* 28/12/2026: era uma grade de 6 cartões iguais com ícone num quadrado (cara de IA); virou lista com linhas finas */
+.feat{padding:22px 0;border-bottom:1px solid rgba(243,215,223,.16)}
+.feat h3{font-family:var(--font-d);font-weight:600;font-size:clamp(21px,2.4vw,26px);line-height:1.2;margin-bottom:6px;color:#fff}
+.feat p{font-size:15.5px;color:var(--ink-dark-soft);max-width:58ch}
+@media(min-width:900px){.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:baseline;padding:26px 0}.feat h3{margin:0}}
 
 /* ---------- 5 · objetivos (continua o bloco escuro) ---------- */
 .objs{background:var(--plum-dark);position:relative;overflow:hidden;padding-top:0}
@@ -881,8 +867,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
       </div>
     </div>
 
-    <p class="eyebrow rv">você se reconhece?</p>
-    <h2 class="h2 rv">Se você já tentou de tudo, você não falhou. <em style="color:var(--pink)">Faltou um caminho.</em></h2>
+        <h2 class="h2 rv">Se você já tentou de tudo, você não falhou. <em style="color:var(--pink)">Faltou um caminho.</em></h2>
     <div class="quotes">
       <div class="quote rv"><em>“Começo a dieta na segunda e largo na quinta.”</em></div>
       <div class="quote rv"><em>“Sou magra de roupa, mas não gosto do que vejo sem.”</em></div>
@@ -898,11 +883,9 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
     <div class="sol-media rv">
       <img src="img/por-dentro-do-app.webp" width="800" height="1000"
            alt="Telas do app LIFE mostrando aulas e guias de alimentação" loading="lazy" decoding="async">
-      <span class="tag">por dentro do app</span>
     </div>
     <div class="sol-copy">
-      <p class="eyebrow rv">o que é o LIFE</p>
-      <h2 class="h2 rv">Não é mais uma dieta. É a <em style="color:var(--pink)">estrutura</em> que faltava.</h2>
+            <h2 class="h2 rv">Não é mais uma dieta. É a estrutura que faltava.</h2>
       <p class="rv">O LIFE é a plataforma da <strong>Paloma Moraes</strong> que junta tudo num lugar só: aulas novas toda semana, dieta e treino personalizados para você, listas de substituição, receitas, comunidade e suporte.</p>
       <p class="rv">Há mais de 3 anos no ar, já é o caminho de <strong>mais de 3.100 mulheres</strong>. Você entra, escolhe seu objetivo e segue com <strong>direção, constância e o Time LIFE inteiro do seu lado</strong>.</p>
       <div class="transparencia rv"><b>Por que funciona:</b> você responde algumas perguntas e recebe na hora a sua dieta e o seu treino personalizados: o plano do seu objetivo ajustado ao que você come, à sua rotina e às suas calorias, e a ficha de treino pelo seu nível, pelos dias que você tem e por onde treina. Sem esperar semanas por agenda: você começa hoje, no seu ritmo.</div>
@@ -912,8 +895,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
 <section class="appdentro" id="appdentro">
   <div class="wrap">
-    <p class="eyebrow rv">por dentro do app</p>
-    <h2 class="h2 rv">Veja como é simples por dentro</h2>
+        <h2 class="h2 rv">Veja como é simples por dentro</h2>
     <p class="lead rv">Tudo organizadinho, na palma da mão, no seu horário.</p>
   </div>
   <div class="app-track" id="appTrack">
@@ -929,8 +911,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 <!-- ===== AMOSTRA DAS AULAS · 4 slots 16:9 (img/aula-01..04.webp) ===== -->
 <section class="aulas" id="aulas">
   <div class="wrap">
-    <p class="eyebrow rv">as aulas por dentro</p>
-    <h2 class="h2 rv">Uma amostra do que você assiste lá dentro</h2>
+        <h2 class="h2 rv">Uma amostra do que você assiste lá dentro</h2>
     <p class="lead rv">Aula nova toda semana, além de mais de 100 já gravadas esperando por você.</p>
     <div class="aula-grid">
       <article class="aula rv">
@@ -955,32 +936,25 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
 <section class="dentro" id="dentro">
   <div class="wrap">
-    <p class="eyebrow rv">o que te espera lá dentro</p>
-    <h2 class="h2 rv">Uma estrutura completa, não conteúdo solto</h2>
+        <h2 class="h2 rv">Uma estrutura completa, não conteúdo solto</h2>
     <p class="lead rv">Assinou, entrou, tá tudo na palma da mão. No app, no seu horário.</p>
     <div class="feats">
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
         <h3>Aulas novas toda semana</h3><p>Mais de 100 aulas gravadas sobre nutrição, treino, rotina, disciplina, saúde mental e estilo de vida. E conteúdo novo chegando sempre.</p>
       </div>
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6.5 6.5h11v11h-11z"/><path d="M3 10V3h7M21 14v7h-7"/></svg></div>
         <h3>12 módulos completos</h3><p>Nutrição, treinos, saúde da mulher, gestão de peso, beleza e autoestima, saúde intestinal, suplementação, sono e mais.</p>
       </div>
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></div>
         <h3>Dieta e treino personalizados</h3><p>A dieta do seu objetivo ajustada ao que você come, às suas restrições e às suas calorias, com lista de substituição. E o treino pelo seu nível, pelos seus dias e por onde você treina.</p>
       </div>
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6.5 2v6M10 2v6M8.25 8v14M17 2c-1.5 2-2 4-2 6 0 2 .8 3 2 3s2-1 2-3c0-2-.5-4-2-6zM17 11v11"/></svg></div>
         <h3>Guia de receitas</h3><p>Receitas práticas e gostosas que cabem na rotina real, sem neura e sem passar fome.</p>
       </div>
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div>
         <h3>Planners e check-lists</h3><p>Ferramentas de organização pra rotina, treino e alimentação saírem do papel de verdade.</p>
       </div>
       <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
         <h3>Comunidade + suporte</h3><p>O Time LIFE junto com você todos os dias. Constância em grupo é muito mais fácil.</p>
       </div>
     </div>
@@ -989,29 +963,27 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
 <section class="objs">
   <div class="wrap">
-    <p class="eyebrow rv">qual é o seu objetivo?</p>
-    <h2 class="h2 rv">Tem um plano com o nome do que você quer</h2>
+        <h2 class="h2 rv">Tem um plano com o nome do que você quer</h2>
     <p class="lead rv">Você não precisa adivinhar. Escolhe o plano do seu objetivo e segue.</p>
   </div>
   <div class="obj-track" id="objTrack">
-    <div class="obj"><span class="n">nº 01</span><h3>Emagrecimento</h3><p>Déficit bem feito, sem sofrimento e sem radicalismo.</p></div>
-    <div class="obj"><span class="n">nº 02</span><h3>Falsa magra</h3><p>Definição e tônus pra quem é magra de roupa.</p></div>
-    <div class="obj"><span class="n">nº 03</span><h3>Bulking</h3><p>Ganhar massa com qualidade, sem virar “inchada”.</p></div>
-    <div class="obj"><span class="n">nº 04</span><h3>Low carb</h3><p>Menos carbo com estratégia, sem perder energia.</p></div>
-    <div class="obj"><span class="n">nº 05</span><h3>Protocolo intestinal</h3><p>Intestino em dia pra destravar o resto.</p></div>
-    <div class="obj"><span class="n">nº 06</span><h3>Clean label</h3><p>Comida de verdade, menos ultraprocessado.</p></div>
-    <div class="obj"><span class="n">nº 07</span><h3>Jejum intermitente</h3><p>Janela alimentar com segurança e direção.</p></div>
-    <div class="obj"><span class="n">nº 08</span><h3>Gestante</h3><p>Nutrição pra essa fase tão especial.</p></div>
-    <div class="obj"><span class="n">nº 09</span><h3>Vegetariana</h3><p>Proteína e equilíbrio sem carne.</p></div>
-    <div class="obj"><span class="n">nº 10</span><h3>Detox</h3><p>Um reset leve pra retomar o foco.</p></div>
+    <div class="obj"><h3>Emagrecimento</h3><p>Déficit bem feito, sem sofrimento e sem radicalismo.</p></div>
+    <div class="obj"><h3>Falsa magra</h3><p>Definição e tônus pra quem é magra de roupa.</p></div>
+    <div class="obj"><h3>Bulking</h3><p>Ganhar massa com qualidade, sem virar “inchada”.</p></div>
+    <div class="obj"><h3>Low carb</h3><p>Menos carbo com estratégia, sem perder energia.</p></div>
+    <div class="obj"><h3>Protocolo intestinal</h3><p>Intestino em dia pra destravar o resto.</p></div>
+    <div class="obj"><h3>Clean label</h3><p>Comida de verdade, menos ultraprocessado.</p></div>
+    <div class="obj"><h3>Jejum intermitente</h3><p>Janela alimentar com segurança e direção.</p></div>
+    <div class="obj"><h3>Gestante</h3><p>Nutrição pra essa fase tão especial.</p></div>
+    <div class="obj"><h3>Vegetariana</h3><p>Proteína e equilíbrio sem carne.</p></div>
+    <div class="obj"><h3>Detox</h3><p>Um reset leve pra retomar o foco.</p></div>
   </div>
   <div class="dots" id="objDots" aria-hidden="true"></div>
 </section>
 
 <section class="passos">
   <div class="wrap">
-    <p class="eyebrow rv">simples assim</p>
-    <h2 class="h2 rv">Como funciona na prática</h2>
+        <h2 class="h2 rv">Como funciona na prática</h2>
     <div class="steps">
       <div class="step rv"><span class="num">1</span><div><h3>Entre pro time</h3><p>Assinou, o acesso chega no seu e-mail e você entra pelo site, no celular ou no computador. Em 5 minutos você tá dentro, e o nosso time te chama no WhatsApp pra te ajudar a começar.</p></div></div>
       <div class="step rv"><span class="num">2</span><div><h3>Receba seu plano</h3><p>Responda algumas perguntas e receba a sua dieta e o seu treino personalizados, em casa ou na academia.</p></div></div>
@@ -1027,8 +999,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
       <span class="tag">Paloma Moraes</span>
     </div>
     <div class="auth-copy">
-      <p class="eyebrow rv">quem te guia</p>
-      <h2 class="h2 rv">A Paloma vai com você o caminho todo</h2>
+            <h2 class="h2 rv">A Paloma vai com você o caminho todo</h2>
       <p class="rv">Formada em Nutrição, a Paloma atendeu <strong>mais de 5 mil pacientes</strong> no consultório antes de criar o LIFE e o Método PLM, pra mulheres cansadas de tentar sozinhas. Hoje ela guia <strong>mais de 3.100 mulheres</strong> dentro do LIFE, todo dia, com a mesma linguagem próxima e sem neura de sempre.</p>
       <div class="auth-selo rv"><span>formada em Nutrição</span><span>criadora do Método PLM</span><span>+3.100 alunas</span></div>
       <!-- ===== FOTOS EXTRAS DA PALOMA · img/paloma-02..04.webp (1:1 · 800×800) ===== -->
@@ -1045,8 +1016,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
 <section>
   <div class="wrap">
-    <p class="eyebrow rv">time life na real</p>
-    <h2 class="h2 rv">Elas pararam de tentar sozinhas</h2>
+        <h2 class="h2 rv">Elas pararam de tentar sozinhas</h2>
     <p class="lead rv">Mais de 3.100 mulheres construindo resultado há mais de 3 anos, cada uma no seu ritmo.</p>
   </div>
   <div class="transf-track" id="transfTrack">
@@ -1090,7 +1060,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do LIFE por 2 anos:</strong> aulas semanais, +100 gravadas, 12 módulos, planos alimentares, receitas e comunidade</span></li>
           <li class="grupo" style="list-style:none">exclusivo do anual</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Módulos Shape Slim, Corrida, Yoga e Pilates</li>
-          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Saúde mental e Psicologia · Foco e Produtividade</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Saúde mental, Psicologia, Foco e Produtividade</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Endocrinologia e Dermatologia</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>MasterClass exclusivas</li>
         </ul>
@@ -1110,7 +1080,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do LIFE por 1 ano:</strong> aulas semanais, +100 gravadas, 12 módulos, planos alimentares, receitas e comunidade</span></li>
           <li class="grupo" style="list-style:none">exclusivo do anual</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Módulos Shape Slim, Corrida, Yoga e Pilates</li>
-          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Saúde mental e Psicologia · Foco e Produtividade</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Saúde mental, Psicologia, Foco e Produtividade</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Endocrinologia e Dermatologia</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>MasterClass exclusivas</li>
         </ul>
@@ -1137,15 +1107,14 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
     <div class="garantia rv">
       <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-      <div><b>7 dias de garantia incondicional</b><span>Entrou e sentiu que não é pra você? A gente devolve 100% do valor, sem burocracia.</span></div>
+      <div><b>7 dias de garantia incondicional</b><span>Entrou e sentiu que não é pra você? A gente devolve 100% do valor.</span></div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <p class="eyebrow rv" style="text-align:center">perguntas frequentes</p>
-    <h2 class="h2 rv" style="text-align:center">Ficou alguma dúvida, gata?</h2>
+        <h2 class="h2 rv" style="text-align:center">Ficou alguma dúvida, gata?</h2>
     <div class="faq-list">
       <div class="faq open rv"><button aria-expanded="true">O plano é personalizado?<span class="pm">+</span></button>
         <div class="resp"><div><p>Sim. Você responde algumas perguntas (objetivo, peso, o que não come, intolerâncias, rotina e onde treina) e o LIFE monta a sua dieta personalizada: o plano do seu objetivo com as trocas, as porções e as calorias ajustadas para você, seguindo as regras da nossa nutricionista responsável. O treino também vem personalizado, com as regras da nossa personal: a ficha do seu nível, nos dias que você tem, em casa ou na academia. Não é uma consulta individual com agenda: é o método da Paloma ajustado a você na hora, com aulas, comunidade e suporte junto.</p></div></div></div>
@@ -1164,7 +1133,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
       <div class="faq rv"><button aria-expanded="false">Qual a diferença entre o anual e o anual mês a mês?<span class="pm">+</span></button>
         <div class="resp"><div><p>Os dois custam R$ 49,90 por mês, valem 1 ano e têm o preço de 2026 congelado. No anual você paga R$ 598,80 em 12x no cartão (parcelado, ocupa o limite) ou à vista no Pix. No anual mês a mês a cobrança vem uma vez por mês no cartão, sem ocupar o limite, com compromisso de 12 meses.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">Tem suporte? Consigo cancelar?<span class="pm">+</span></button>
-        <div class="resp"><div><p>Tem suporte sim, e você nunca fica sem resposta. Nos primeiros 7 dias você pode cancelar com devolução de 100% do valor, sem burocracia. Depois disso, vale a regra do plano que você escolheu, explicada no checkout.</p></div></div></div>
+        <div class="resp"><div><p>Tem suporte sim, e você nunca fica sem resposta. Nos primeiros 7 dias você pode cancelar com devolução de 100% do valor. Depois disso, vale a regra do plano que você escolheu, explicada no checkout.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1173,7 +1142,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
   <div class="neve" aria-hidden="true"></div>
   <div class="wrap">
     <img class="bfly rv" src="https://palomamoraesnutri.com.br/wp-content/uploads/2024/02/Simbolo-sem-fundo-Life-metodo-plm.png" alt="" width="64" height="64">
-    <h2 class="rv">Chegue em janeiro com <em>tudo pronto</em>.</h2>
+    <h2 class="rv">Chegue em janeiro com tudo pronto.</h2>
     <p class="rv so-dobro">LIFE em Dobro: 12x de R$ 49,90 e 2 anos de acesso. Só até domingo, 13/12.</p>
     <p class="rv so-congela">Entra em dezembro e congela R$ 49,90 por mês. Em 2027 sobe. Só até 31/12.</p>
     <a class="btn rv so-dobro" data-cta="dobro" href="https://chk.eduzz.com/i72ydcv5?utm_source=lp-teste&amp;utm_campaign=dezembro&amp;utm_content=cta-final-dobro" rel="noopener">QUERO O LIFE EM DOBRO</a>
@@ -1181,18 +1150,18 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
     <a class="alt rv" href="#planos">ver as opções</a>
     <div class="selo-mini rv">
       <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-      compra segura · 7 dias de garantia incondicional
+      7 dias de garantia incondicional
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>LIFE · Método PLM · por Paloma Moraes</span>
+    <span>LIFE, o Método PLM da Paloma Moraes</span>
     <span>Este produto não substitui acompanhamento médico ou nutricional individual.</span>
     <span class="credenciais" style="font-size:13px">Nutricionista responsável: Beatriz Ossovski Barros, CRN-1/29445/P · Educação física: Thaís Macedo, CREF 012705-G/DF</span>
     <span><a href="https://palomamoraesnutri.com.br" rel="noopener">palomamoraesnutri.com.br</a></span>
-    <span style="opacity:.55">Preço de 2026 · válido para quem entrar até 31/12/2026 às 23h59</span>
+    <span style="opacity:.55">Preço de 2026 válido para quem entrar até 31/12/2026 às 23h59</span>
   </div>
 </footer>
 
