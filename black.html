@@ -998,8 +998,8 @@ html:not([data-dz="antes"]) .leg-r{display:none!important}html:not([data-dz="ant
       <li class="rv"><span class="fala">“Eu já corro.”</span><span class="muda">O treino conta com a corrida e pode ganhar exercícios pensados para quem corre.</span></li>
     </ul>
     <div class="prazos">
-      <div><h3>O treino sai assim que você responde</h3><p>Com vídeo de cada exercício, em casa ou na academia. Dá para treinar no mesmo dia em que você entra.</p></div>
-      <div><h3>A dieta chega em até 24 horas</h3><p>Porque nenhuma dieta nova abre sem o ok da nossa nutricionista. Ela confere a sua, e o app te avisa quando estiver pronta.</p></div>
+      <div><h3><span class="marca">O treino sai assim que você responde</span></h3><p>Com vídeo de cada exercício, em casa ou na academia. Dá para treinar no mesmo dia em que você entra.</p></div>
+      <div><h3><span class="marca">A dieta chega em até 24 horas</span></h3><p>Porque nenhuma dieta nova abre sem o ok da nossa nutricionista. Ela confere a sua, e o app te avisa quando estiver pronta.</p></div>
     </div>
     <p class="conta-nota">Tem alguma condição de saúde, está grávida ou amamentando? A equipe de nutrição conversa com você antes de liberar a dieta, e aí pode levar um pouco mais. O LIFE não é consulta individual e não substitui o seu médico.</p>
   </div>
@@ -1180,9 +1180,9 @@ html:not([data-dz="antes"]) .leg-r{display:none!important}html:not([data-dz="ant
         <thead><tr><th>dom</th><th>seg</th><th>ter</th><th>qua</th><th>qui</th><th>sex</th><th>sáb</th></tr></thead>
         <tbody><tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td class="r" title="último dia para responder e começar com a dieta pronta">15</td><td>16</td></tr><tr><td class="ini" title="começa o Desafio">17</td><td class="d">18</td><td class="d">19</td><td class="d">20</td><td class="d">21</td><td class="d">22</td><td class="d">23</td></tr><tr><td class="d">24</td><td class="d">25</td><td class="d">26</td><td class="d">27</td><td class="d">28</td><td class="d">29</td><td class="d">30</td></tr><tr><td class="d">31</td><td class="d">1</td><td class="d">2</td><td class="d">3</td><td class="d">4</td><td class="d">5</td><td class="c">6</td></tr><tr><td class="c">7</td><td class="c">8</td><td class="c">9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr></tbody></table>
       <ul class="cal-leg">
-        <li class="leg-r"><i style="box-shadow:inset 0 0 0 2px var(--rose)"></i>15/01: responda até aqui e comece com a dieta pronta</li>
-        <li><i style="background:#fff"></i>17/01: todo mundo começa</li>
-        <li><i style="background:var(--pink)"></i>até 05/02: Desafio</li>
+        <li class="leg-r"><i style="box-shadow:inset 0 0 0 2px var(--ouro)"></i>15/01: responda até aqui e comece com a dieta pronta</li>
+        <li><i style="background:var(--pink);box-shadow:0 0 0 2px var(--ouro-claro)"></i>17/01: todo mundo começa</li>
+        <li><i style="background:var(--ouro)"></i>até 05/02: Desafio</li>
         <li><i style="background:rgba(243,215,223,.3)"></i>06 a 09/02: Carnaval</li>
       </ul>
     </div>
@@ -1752,6 +1752,38 @@ html:not([data-dz="antes"]) .leg-r{display:none!important}html:not([data-dz="ant
   document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="eduzz.com"]'):null;if(!a)return;var c='';try{c=new URL(a.href).searchParams.get('utm_content')||'';}catch(x){}send('clique',c||a.getAttribute('data-cta')||'checkout');},true);
 })();
 </script>
+<style>
+/* 31/12/2026: destaque dourado de 2027 (pedido do Natan). O rosa fica na marca; o que é para notar e clicar vai no ouro */
+html.ano27{--ouro:#F2C14E;--ouro-claro:#FFE29A;--ouro-fundo:#DDA02F;--ouro-tinta:#2E1420;
+  --gelo-1:#FFE9B0;--gelo-2:#F7CF6B;--gelo-3:#F2C14E;--gelo-4:#A61E4D;--gelo-k:#2E1420;--bf-y:#F2C14E;--bf-y-soft:#FFE9B0;--bf-k:#2E1420}
+html.ano27 .bf-bar,html.ano27 .bf-tape{background:linear-gradient(100deg,var(--ouro) 0%,var(--ouro-claro) 24%,var(--ouro) 48%,#E6AE3C 72%,var(--ouro-claro) 100%)!important;border-color:rgba(46,20,32,.45)!important}
+html.ano27 .hero-bf,html.ano27 .plan .badge.bf{background:linear-gradient(135deg,var(--ouro-claro),var(--ouro) 60%,#E6AE3C);border-color:var(--ouro-claro)}
+html.ano27 .hero-bf{box-shadow:0 0 0 4px rgba(242,193,78,.12),0 8px 26px rgba(242,193,78,.25)}
+html.ano27 .plan .badge.bf{box-shadow:0 6px 20px rgba(221,160,47,.35)}
+html.ano27 .hero-copy h1 em,html.ano27 .final h2 em{filter:drop-shadow(0 0 18px rgba(242,193,78,.28))}
+html.ano27 .hero::before{background:radial-gradient(40% 36% at 74% 40%,rgba(242,193,78,.12),transparent 70%)}
+html.ano27 .final::after{background:radial-gradient(45% 38% at 50% 0%,rgba(242,193,78,.1),transparent 70%)}
+html.ano27 .hero-copy .sub strong,html.ano27 .desaf-txt strong,html.ano27 .preco .lead strong,html.ano27 .hero-direto{color:var(--ouro)}
+html.ano27 .btn:not(.ghost){background:linear-gradient(180deg,#F9D36F,var(--ouro) 55%,#E6AE3C);color:var(--ouro-tinta);box-shadow:0 8px 24px rgba(221,160,47,.32)}
+html.ano27 .btn:not(.ghost):hover{background:linear-gradient(180deg,var(--ouro-claro),#F5CA5E 55%,var(--ouro))}
+html.ano27 .btn:focus-visible{outline-color:var(--pink)}
+html.ano27 .plan.anual{box-shadow:0 22px 60px -12px rgba(242,193,78,.28),0 18px 48px rgba(0,0,0,.35)}
+html.ano27 .plan.anual::before{background:conic-gradient(from var(--bfa),rgba(242,193,78,.55) 0deg,rgba(242,193,78,.55) 230deg,var(--ouro) 290deg,#FFF6DC 315deg,var(--ouro) 340deg,rgba(242,193,78,.55) 360deg)}
+html.ano27 .bonus-pill,html.ano27 .plan .dia{background:#FFF4D6;border-color:rgba(221,160,47,.5);color:#5E3A0C}
+html.ano27 .bonus-pill b{color:var(--ouro-tinta)}
+html.ano27 .preco .duvida-link{color:var(--ink-dark-soft)}html.ano27 .preco .duvida-link a{color:var(--ouro)}
+/* barra fixa: fundo escuro para o botão dourado ser a única coisa acesa */
+html.ano27 .sticky-cta{background:rgba(28,14,22,.97);border-top-color:rgba(242,193,78,.45)}
+html.ano27 .sticky-cta .p{color:var(--rose)}
+html.ano27 .sticky-cta .p b{color:var(--ouro)}
+html.ano27 .sticky-cta .btn{box-shadow:none}
+/* fundo claro: texto dourado não dá leitura, então vira marca-texto */
+.marca{background:linear-gradient(transparent 58%,rgba(242,193,78,.6) 58%,rgba(242,193,78,.6) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* calendário: dias do Desafio em ouro, o dia da largada em rosa */
+html.ano27 .cal .d{background:var(--ouro);color:var(--ouro-tinta)}
+html.ano27 .cal .ini{background:var(--pink);color:#fff;box-shadow:0 0 0 2px var(--ouro-claro)}
+html.ano27[data-dz="antes"] .cal .r{box-shadow:inset 0 0 0 2px var(--ouro);color:var(--ouro)}
+</style>
 <style>
 /* EXP-018 (09/12/2026): ajuda no pagamento para quem volta do checkout sem pagar; dúvida leva para o WhatsApp do time. */
 .duvida-link{margin-top:10px;text-align:center;font-size:14px;color:var(--ink-soft)}
