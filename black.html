@@ -1296,7 +1296,7 @@ html:not([data-dz="antes"]) .leg-r{display:none!important}html:not([data-dz="ant
         <p class="tipo">Anual · 1 ano de acesso</p>
         <p class="preco-num">R$&nbsp;59,90<small style="font-size:.42em;font-weight:500;opacity:.7">/mês</small></p>
         <p class="preco-sub">12x no cartão, ou R$ 718,80 à vista no Pix</p>
-        <div class="bonus-pill conta-anual"><b>Paga 8 meses e leva 12.</b><span class="dia"><span class="dia-conta">R$ 718,80 ÷ 365 dias</span> <span class="dia-res">= R$ 1,97 por dia</span></span></div>
+        <div class="bonus-pill conta-anual"><b>Paga 8 meses e leva 12 = R$&nbsp;1,97 por dia</b></div>
         <ul>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do LIFE por 1 ano:</strong> dieta e treino personalizados, aulas semanais, +100 gravadas, 12 módulos, receitas e comunidade</span></li>
           <li class="grupo" style="list-style:none">exclusivo do anual</li>
@@ -1815,9 +1815,7 @@ html.ano27 .plan.anual::before{background:conic-gradient(from var(--bfa),rgba(24
 html.ano27 .bonus-pill,html.ano27 .plan .dia{background:#FFF4D6;border-color:rgba(221,160,47,.5);color:#5E3A0C}
 html.ano27 .bonus-pill b{color:var(--ouro-tinta)}
 html.ano27 .preco .duvida-link{color:var(--ink-dark-soft)}html.ano27 .preco .duvida-link a{color:var(--ouro)}
-.conta-anual{flex-direction:column;align-items:flex-start;gap:10px;padding:14px;margin-bottom:20px;font-size:16px}
-html.ano27 .conta-anual .dia{margin:0;width:100%;background:#fff;border:1px solid rgba(221,160,47,.55);font-size:13.5px;padding:9px 12px;border-radius:10px}
-@media(max-width:400px){html.ano27 .conta-anual{padding:12px}html.ano27 .conta-anual .dia{font-size:12.3px;padding:9px;white-space:nowrap}}
+.conta-anual{justify-content:center;text-align:center;padding:14px 8px;margin-bottom:20px;font-size:clamp(11.5px,3.45vw,16px);white-space:nowrap}
 /* barra fixa: fundo escuro para o botão dourado ser a única coisa acesa */
 html.ano27 .sticky-cta{background:rgba(28,14,22,.97);border-top-color:rgba(242,193,78,.45)}
 html.ano27 .sticky-cta .p{color:var(--rose)}
