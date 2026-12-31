@@ -811,15 +811,33 @@ html[data-dz="antes"] .dz-antes,html[data-dz="vespera"] .dz-vespera,html[data-dz
 
 /* o que ela conta -> o que muda */
 .conta{background:var(--bg)}
-.conta-lista{list-style:none;margin:34px 0 0;border-top:1px solid var(--line)}
-.conta-lista li{padding:20px 0;border-bottom:1px solid var(--line)}
-.conta-lista .fala{display:block;font-family:var(--font-d);font-style:italic;font-size:clamp(21px,2.6vw,27px);line-height:1.25;color:var(--pink-deep)}
-.conta-lista .muda{display:block;margin-top:6px;font-size:16.5px;color:var(--ink);max-width:52ch}
-.prazos{display:grid;gap:26px;margin-top:34px}
-.prazos h3{font-size:22px;margin-bottom:6px}
-.prazos p{color:var(--ink-soft);font-size:16px;max-width:48ch}
-.conta-nota{margin-top:26px;font-size:14.5px;color:var(--ink-soft);max-width:62ch}
-@media(min-width:860px){.conta-lista li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:baseline;padding:24px 0}.conta-lista .muda{margin:0}.prazos{grid-template-columns:1fr 1fr;gap:48px}}
+.fichas{display:grid;gap:18px;margin-top:26px}
+.ficha{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:22px 20px;box-shadow:var(--shadow-card);display:flex;flex-direction:column}
+.ficha header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.ficha h3{font-size:27px}
+.ficha .prazo{background:#F2C14E;color:#2E1420;font-size:13px;font-weight:800;border-radius:999px;padding:6px 13px;white-space:nowrap}
+.ficha .fala{font-family:var(--font-d);font-style:italic;font-size:20px;line-height:1.25;color:var(--pink-deep);margin-bottom:10px}
+.troca{display:grid;grid-template-columns:1fr 22px 1fr;align-items:center;gap:8px;margin-bottom:22px}
+.troca span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:98px;border-radius:16px;padding:10px 6px;text-align:center;font-size:15px;line-height:1.2;font-weight:700}
+.troca span i{font-style:normal;font-size:34px;line-height:1.1}
+.troca .de{background:var(--rose-soft);color:var(--ink-soft)}
+.troca .de i{filter:grayscale(1);opacity:.5}
+.troca .para{background:#FFF4D6;box-shadow:inset 0 0 0 2px #F2C14E;color:var(--ink)}
+.troca .seta{color:var(--pink);font-size:22px;text-align:center}
+.foto{position:relative;border-radius:16px;overflow:hidden;margin-bottom:22px}
+.foto img{width:100%;height:210px;object-fit:cover}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(28,14,22,.88))}
+.foto .fala,.foto .feito{position:absolute;z-index:1;left:14px}
+.foto .fala{bottom:46px;margin:0;color:#fff}
+.foto .feito{bottom:13px;background:#F2C14E;color:#2E1420;font-size:13.5px;font-weight:800;border-radius:999px;padding:4px 12px}
+.semana{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.semana i{font-style:normal;font-weight:800;font-size:14px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:11px;background:var(--rose-soft);color:var(--ink-soft)}
+.semana .on{background:#F2C14E;color:#2E1420}
+.mini-t{font-size:15px;font-weight:700;margin:9px 0 20px}
+.ficha .ok{margin-top:auto;padding-top:15px;border-top:1px solid var(--line);display:flex;gap:9px;align-items:center;font-size:15px;font-weight:700;line-height:1.35}
+.ficha .ok svg{flex:0 0 19px;height:19px;stroke:var(--green);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.conta-nota{margin-top:20px;font-size:13.5px;line-height:1.5;color:var(--ink-soft);max-width:70ch}
+@media(min-width:860px){.fichas{grid-template-columns:1fr 1fr;gap:26px}.ficha{padding:28px}}
 
 /* Desafio de Carnaval: o mês de verdade */
 .desafio{background:var(--plum);color:#F6E7EC}
@@ -976,19 +994,25 @@ html:not([data-dz="antes"]) .leg-r{display:none!important}html:not([data-dz="ant
 <section class="conta" id="personalizado">
   <div class="wrap">
     <h2 class="h2 rv">O que você conta muda o que você recebe</h2>
-    <p class="lead rv">Antes de montar a sua dieta e o seu treino, o LIFE pergunta. E cada resposta mexe em alguma coisa.</p>
-    <ul class="conta-lista">
-      <li class="rv"><span class="fala">“Não como nada com leite.”</span><span class="muda">O iogurte vira iogurte vegetal e o whey vira proteína vegetal. Você não precisa adaptar nada sozinha.</span></li>
-      <li class="rv"><span class="fala">“Sou vegetariana.”</span><span class="muda">No lugar da carne entra proteína vegetal, já na quantidade que equivale.</span></li>
-      <li class="rv"><span class="fala">“Meu joelho dói.”</span><span class="muda">Exercício que pode piorar é trocado. No agachamento que fica, um banco marca até onde você desce.</span></li>
-      <li class="rv"><span class="fala">“Só tenho dois dias na semana.”</span><span class="muda">Você recebe dois treinos de corpo inteiro, em vez de uma ficha que não ia conseguir cumprir.</span></li>
-      <li class="rv"><span class="fala">“Eu já corro.”</span><span class="muda">O treino conta com a corrida e pode ganhar exercícios pensados para quem corre.</span></li>
-    </ul>
-    <div class="prazos">
-      <div><h3><span class="marca">O treino sai assim que você responde</span></h3><p>Com vídeo de cada exercício, em casa ou na academia. Dá para treinar no mesmo dia em que você entra.</p></div>
-      <div><h3><span class="marca">A dieta chega em até 24 horas</span></h3><p>Porque nenhuma dieta nova abre sem o ok da nossa nutricionista. Ela confere a sua, e o app te avisa quando estiver pronta.</p></div>
+    <div class="fichas">
+      <article class="ficha rv">
+        <header><h3>Sua dieta</h3><span class="prazo">em até 24 horas</span></header>
+        <p class="fala">“Não como nada com leite”</p>
+        <div class="troca"><span class="de"><i aria-hidden="true">🥛</i><s>iogurte</s></span><b class="seta" aria-label="vira">→</b><span class="para"><i aria-hidden="true">🥥</i>iogurte vegetal</span></div>
+        <p class="fala">“Sou vegetariana”</p>
+        <div class="troca"><span class="de"><i aria-hidden="true">🍗</i><s>carne</s></span><b class="seta" aria-label="vira">→</b><span class="para"><i aria-hidden="true">🌱</i>proteína vegetal</span></div>
+        <p class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Só abre com o ok da nossa nutricionista</p>
+      </article>
+      <article class="ficha rv">
+        <header><h3>Seu treino</h3><span class="prazo">no mesmo dia</span></header>
+        <div class="foto"><img src="img/treino-agachamento.webp" width="640" height="356" loading="lazy" alt="Aula de agachamento em vídeo dentro do LIFE"><p class="fala">“Meu joelho dói”</p><span class="feito">exercício trocado</span></div>
+        <p class="fala">“Só tenho dois dias”</p>
+        <div class="semana" role="img" aria-label="Dois treinos na semana"><i>S</i><i class=on>T</i><i>Q</i><i class=on>Q</i><i>S</i><i>S</i><i>D</i></div>
+        <p class="mini-t">2 treinos de corpo inteiro</p>
+        <p class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Com vídeo, em casa ou na academia</p>
+      </article>
     </div>
-    <p class="conta-nota">Tem alguma condição de saúde, está grávida ou amamentando? A equipe de nutrição conversa com você antes de liberar a dieta, e aí pode levar um pouco mais. O LIFE não é consulta individual e não substitui o seu médico.</p>
+    <p class="conta-nota">Grávida, amamentando ou com alguma condição de saúde? A nutrição fala com você antes, e pode levar um pouco mais. O LIFE não é consulta individual nem substitui o seu médico.</p>
   </div>
 </section>
 
@@ -1750,8 +1774,6 @@ html.ano27 .sticky-cta{background:rgba(28,14,22,.97);border-top-color:rgba(242,1
 html.ano27 .sticky-cta .p{color:var(--rose)}
 html.ano27 .sticky-cta .p b{color:var(--ouro)}
 html.ano27 .sticky-cta .btn{box-shadow:none}
-/* fundo claro: texto dourado não dá leitura, então vira marca-texto */
-.marca{background:linear-gradient(transparent 58%,rgba(242,193,78,.6) 58%,rgba(242,193,78,.6) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* calendário: dias do Desafio em ouro, o dia da largada em rosa */
 html.ano27 .cal .d{background:var(--ouro);color:var(--ouro-tinta)}
 html.ano27 .cal .ini{background:var(--pink);color:#fff;box-shadow:0 0 0 2px var(--ouro-claro)}
