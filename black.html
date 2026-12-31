@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>LIFE | Entra em dezembro e congela R$ 49,90 por mês</title>
-<meta property="og:title" content="LIFE: entra em dezembro e congela R$ 49,90 por mês">
-<meta property="og:description" content="Em 2027 o LIFE sobe de preço. Quem entra até 31/12 fica com o valor de hoje: aulas, dieta e treino personalizados com a Paloma Moraes e o Time LIFE.">
-<meta name="description" content="Em 2027 o LIFE sobe de preço. Quem entra em dezembro congela R$ 49,90 por mês: aulas, dieta e treino personalizados. 7 dias de garantia. Só até 31/12.">
+<title>LIFE da Paloma Moraes · Aulas, dieta e treino personalizados</title>
+<meta property="og:title" content="LIFE da Paloma Moraes: aulas, dieta e treino personalizados">
+<meta property="og:description" content="Dieta e treino personalizados, aulas toda semana e comunidade com a Paloma Moraes e o Time LIFE. 7 dias de garantia.">
+<meta name="description" content="O método da Paloma Moraes com aulas toda semana, dieta e treino personalizados, app e comunidade de +3.100 alunas. 7 dias de garantia.">
 <link rel="icon" type="image/png" href="https://palomamoraesnutri.com.br/wp-content/uploads/2024/03/cropped-Logotipo-principal-sem-fundo-Life-metodo-plm-192x192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -784,6 +784,28 @@ footer a{color:var(--ink-dark-soft)}
 <style>html:not(.dobro) .so-dobro{display:none!important}html.dobro .so-congela{display:none!important}</style>
 <script>/* Semana do Dobro (07 a 13/12/2026): a versão Dobro aparece só até 13/12 23h59; depois a landing volta sozinha ao "congela". */
 if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentElement.classList.add('dobro');</script>
+<!-- Virada de 2027 (31/12/2026): os blocos .so-congela (preço de 2026) valem até 31/12 23h59 e os .so-2027 entram à 00h de 01/01, pela data, sem publicar de novo. -->
+<style>html:not(.ano27) .so-2027{display:none!important}html.ano27 .so-congela,html.ano27 .so-dobro{display:none!important}
+/* em 2027 sai o tema gelo (era do "congela o preço") e as mesmas peças ficam no rosa da marca */
+html.ano27{--gelo-1:#FFF3F7;--gelo-2:#FBDCE7;--gelo-3:#F5B3CA;--gelo-4:#D6336C;--gelo-k:#3D1B2C;--bf-y:#FBDCE7;--bf-y-soft:#FFF3F7;--bf-k:#3D1B2C}
+html.ano27 .neve{display:none}
+html.ano27 .bf-bar,html.ano27 .bf-tape{background:linear-gradient(100deg,var(--gelo-2) 0%,var(--gelo-1) 22%,var(--gelo-2) 44%,#F8C9DA 70%,var(--gelo-1) 100%)!important;border-color:rgba(61,27,44,.4)!important}
+html.ano27 .bf-bar .bf-grp>span::after,html.ano27 .bf-tape .bf-grp>span::after{content:"·"}
+html.ano27 .hero-copy h1 em{filter:drop-shadow(0 0 18px rgba(240,101,149,.3))}
+html.ano27 .hero::before{background:radial-gradient(40% 36% at 74% 40%,rgba(240,101,149,.14),transparent 70%)}
+html.ano27 .final::after{background:radial-gradient(45% 38% at 50% 0%,rgba(240,101,149,.14),transparent 70%)}
+html.ano27 .bf-seal{filter:drop-shadow(0 10px 22px rgba(0,0,0,.55))}
+html.ano27 .bf-seal svg>circle:nth-of-type(2){stroke:rgba(61,27,44,.35)}
+html.ano27 .hero-bf,html.ano27 .plan .badge.bf{background:linear-gradient(135deg,var(--gelo-1),var(--gelo-2) 60%,#F8C9DA)}
+html.ano27 .hero-bf{box-shadow:0 0 0 4px rgba(240,101,149,.08),0 8px 26px rgba(240,101,149,.18),inset 0 1px 0 #fff}
+html.ano27 .plan .badge.bf{box-shadow:0 6px 20px rgba(214,51,108,.22),inset 0 1px 0 #fff}
+html.ano27 .plan.anual{box-shadow:0 22px 60px -12px rgba(240,101,149,.3),0 18px 48px rgba(0,0,0,.35);background-image:none}
+html.ano27 .plan.anual::before{background:conic-gradient(from var(--bfa),rgba(240,101,149,.3) 0deg,rgba(240,101,149,.3) 230deg,var(--gelo-3) 290deg,#fff 315deg,var(--gelo-3) 340deg,rgba(240,101,149,.3) 360deg)}
+html.ano27 .bonus-pill,html.ano27 .plan .dia{background:#FDF0F4;border-color:rgba(214,51,108,.25);color:#7A2B49}
+html.ano27 .sticky-cta{background:linear-gradient(100deg,var(--gelo-2),var(--gelo-1) 50%,#F8C9DA);border-top-color:rgba(61,27,44,.35)}</style>
+<script>(function(){var V=new Date('2027-01-01T00:00:00-03:00').getTime(),h=document.documentElement;
+  function vira(){h.classList.remove('dobro');h.classList.add('ano27');}
+  if(Date.now()>=V)vira();else if(V-Date.now()<864e5)setTimeout(vira,V-Date.now()+500);})();</script>
 </head>
 <!-- data-modo: "montagem" mostra os espaços de foto vazios · "live" esconde -->
 <body data-modo="live">
@@ -795,6 +817,10 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
   <span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span data-falta>até 31/12</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span data-falta>até 31/12</span></span>
   <span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span data-falta>até 31/12</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span data-falta>até 31/12</span></span>
 </span></a>
+<a class="bf-bar so-2027" href="#planos" aria-label="O LIFE de 2027 chegou, com dieta e treino personalizados. Ver os planos"><span class="bf-track" aria-hidden="true">
+  <span class="bf-grp"><span>O LIFE de 2027 chegou</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span><span>O LIFE de 2027 chegou</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span></span>
+  <span class="bf-grp"><span>O LIFE de 2027 chegou</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span><span>O LIFE de 2027 chegou</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span></span>
+</span></a>
 
 <header class="hero">
   <div class="neve" aria-hidden="true"></div>
@@ -804,12 +830,12 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
         <img src="https://palomamoraesnutri.com.br/wp-content/uploads/2024/02/Simbolo-sem-fundo-Life-metodo-plm.png" alt="" width="30" height="30">
         life <small>método plm</small>
       </span>
-      <a class="mini" href="#planos">preço de 2026</a>
+      <a class="mini" href="#planos"><span class="so-congela">preço de 2026</span><span class="so-2027">ver os planos</span></a>
     </div>
 
     <div class="hero-grid">
       <div class="hero-copy">
-        <span class="hero-bf hero-anim d2 so-dobro">LIFE em Dobro · só até domingo, 13/12</span><span class="hero-bf hero-anim d2 so-congela">Preço de 2026 · só até 31/12</span>
+        <span class="hero-bf hero-anim d2 so-dobro">LIFE em Dobro · só até domingo, 13/12</span><span class="hero-bf hero-anim d2 so-congela">Preço de 2026 · só até 31/12</span><span class="hero-bf hero-anim d2 so-2027">Dieta e treino personalizados</span>
         <h1 class="so-dobro">
           <span class="hero-anim d2" style="display:block">Até domingo,</span>
           <span class="hero-anim d3" style="display:block">o LIFE tá em <em>Dobro<svg viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 6, 150 20, 296 10"/></svg></em>.</span>
@@ -818,24 +844,31 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
           <span class="hero-anim d2" style="display:block">Entra em dezembro</span>
           <span class="hero-anim d3" style="display:block">e congela <em>R$&nbsp;49,90<svg viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 6, 150 20, 296 10"/></svg></em>.</span>
         </h1>
+        <h1 class="so-2027">
+          <span class="hero-anim d2" style="display:block">O LIFE de 2027 chegou,</span>
+          <span class="hero-anim d3" style="display:block">e ele é <em>seu<svg viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 6, 150 20, 296 10"/></svg></em>.</span>
+        </h1>
         <!-- Ícone animado do app (Lottie). O <img> é o 1º quadro: pinta na hora,
              fica no lugar enquanto a animação carrega e é o que aparece pra quem
              tem "reduzir movimento" ligado ou está sem JavaScript. -->
         <div class="hero-media-mobile hero-anim d4">
           <div class="hero-icon" data-lottie="img/hero-icon.json">
             <img class="hero-icon-poster" src="img/hero-icon-poster.webp" alt="Ícone do app LIFE, por Paloma Moraes" fetchpriority="high" width="600" height="600">
-            <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcM" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcM" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
+            <span class="bf-seal so-congela" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcM" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcM" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span><span class="bf-seal so-2027" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcM27" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcM27" textLength="226" lengthAdjust="spacing">DIETA E TREINO • PARA VOCÊ • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">2027</text></svg></span>
           </div>
         </div>
         <p class="sub hero-anim d5 so-dobro">A Paloma deixou a condição da Black rolando até domingo pra quem ficou de fora: você paga <strong>12x de R$ 49,90 e leva 2 anos de LIFE</strong>. Aulas toda semana, dieta e treino personalizados para você, com a Paloma e o Time LIFE do seu lado.</p>
         <p class="sub hero-anim d5 so-congela">Em 2027 o LIFE sobe de preço. Quem entra agora <strong>paga o valor de hoje o ano inteiro</strong>: aulas toda semana, dieta e treino personalizados para você, com a Paloma e o Time LIFE do seu lado. E chega em janeiro com tudo pronto.</p>
+        <p class="sub hero-anim d5 so-2027">Você conta o que não come, onde dói e quantos dias tem, e recebe <strong>a dieta e o treino personalizados para você</strong>. Com aulas toda semana, comunidade, a Paloma e o Time LIFE do seu lado.</p>
         <div class="hero-ctas hero-anim d6">
           <a class="btn so-dobro" href="#planos">QUERO O LIFE EM DOBRO</a>
           <a class="btn so-congela" href="#planos">QUERO CONGELAR MEU PREÇO</a>
+          <a class="btn so-2027" href="#planos">QUERO COMEÇAR AGORA</a>
           <a class="btn ghost" href="#appdentro">ver por dentro do app</a>
         </div>
         <a class="hero-direto hero-anim d6 so-dobro" data-cta="dobro" href="https://chk.eduzz.com/G96V2NRA01?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=dezembro&amp;utm_content=hero-direto-dobro" rel="noopener">já decidi: quero os 2 anos em Dobro &rarr;</a>
         <a class="hero-direto hero-anim d6 so-congela" data-cta="anual" href="https://chk.eduzz.com/KW8K727D01?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=hero-direto" rel="noopener">já decidi: anual a R$ 49,90 por mês &rarr;</a>
+        <a class="hero-direto hero-anim d6 so-2027" data-cta="anual" href="https://chk.eduzz.com/4h4j4ogc?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=hero-direto" rel="noopener">já decidi: anual em 12x de R$ 59,90 &rarr;</a>
         <div class="hero-stats hero-anim d6">
           <div><b data-count="3100" data-prefix="+">+3.100</b><span>alunas ativas</span></div>
           <div><b data-count="3" data-prefix="" data-suffix="+">3+</b><span>anos de LIFE</span></div>
@@ -845,7 +878,7 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
       <div class="hero-photo hero-anim d3">
         <div class="hero-icon" data-lottie="img/hero-icon.json">
           <img class="hero-icon-poster" src="img/hero-icon-poster.webp" alt="Ícone do app LIFE, por Paloma Moraes" fetchpriority="high" width="600" height="600">
-          <span class="bf-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcD" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcD" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span>
+          <span class="bf-seal so-congela" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcD" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcD" textLength="226" lengthAdjust="spacing">PREÇO DE 2026 • CONGELADO • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">49,90</text></svg></span><span class="bf-seal so-2027" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#CDEFFC" stroke="#0B2A3C" stroke-width="1.2"/><circle cx="50" cy="50" r="27" fill="none" stroke="rgba(11,42,60,.35)" stroke-width=".8"/><defs><path id="bfArcD27" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><g class="ring"><text><textPath href="#bfArcD27" textLength="226" lengthAdjust="spacing">DIETA E TREINO • PARA VOCÊ • </textPath></text></g><text class="mid" x="50" y="57" text-anchor="middle" style="font-size:19px">2027</text></svg></span>
         </div>
       </div>
     </div>
@@ -1058,17 +1091,21 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
 
 </section>
 
-<div class="bf-tape-wrap" aria-hidden="true"><div class="bf-tape"><span class="bf-track"><span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span></span><span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span></span></span></div></div>
+<div class="bf-tape-wrap so-congela" aria-hidden="true"><div class="bf-tape"><span class="bf-track"><span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span></span><span class="bf-grp"><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span><span>Preço de 2026 congelado</span><span>R$ 49,90 por mês</span><span>Em 2027 sobe</span></span></span></div></div>
+<div class="bf-tape-wrap so-2027" aria-hidden="true"><div class="bf-tape"><span class="bf-track"><span class="bf-grp"><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span></span><span class="bf-grp"><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span><span>Dieta personalizada</span><span>Treino personalizado</span><span>Menos de R$ 2 por dia</span></span></span></div></div>
 
 <section class="preco" id="planos">
   <div class="wrap">
     <p class="eyebrow rv so-dobro">LIFE em Dobro · só até domingo, 13/12, às 23h59</p>
     <p class="eyebrow rv so-congela">só em dezembro · até 31/12 às 23h59</p>
+    <p class="eyebrow rv so-2027">escolha o seu plano</p>
     <h2 class="h2 rv so-dobro">2 anos de LIFE pelo preço de&nbsp;1</h2>
     <h2 class="h2 rv so-congela">Entra em dezembro e congela R$&nbsp;49,90 por&nbsp;mês</h2>
+    <h2 class="h2 rv so-2027">Dieta e treino para você, por menos de R$&nbsp;2 por&nbsp;dia</h2>
     <p class="lead rv so-dobro">É a condição da Black, de volta só esta semana: você paga 12x de R$ 49,90 (ou R$ 598,80 no Pix) e leva <strong>2 anos de acesso</strong>, no preço de 2026. E tem 7 dias de garantia incondicional.</p>
     <p class="lead rv so-congela">Em 2027 o LIFE sobe de preço. Quem entra agora não paga o aumento: <strong>fica com o valor de 2026 pelos 12 meses do plano</strong>. E tem 7 dias de garantia incondicional.</p>
-    <div class="bf-clock rv" data-clock role="timer" aria-label="Tempo até o fim do preço de 2026, 31/12 às 23h59">
+    <p class="lead rv so-2027">No anual <strong>você paga 8 meses e leva 12</strong>: são 12x de R$ 59,90, com 1 ano de acesso a tudo. E tem 7 dias de garantia incondicional.</p>
+    <div class="bf-clock rv so-congela" data-clock role="timer" aria-label="Tempo até o fim do preço de 2026, 31/12 às 23h59">
       <span class="lbl so-dobro">o Dobro acaba em</span><span class="lbl so-congela">o preço de 2026 acaba em</span>
       <div class="cells"><div class="cell"><b data-u="d">--</b><i>dias</i></div><div class="cell"><b data-u="h">--</b><i>horas</i></div><div class="cell"><b data-u="m">--</b><i>min</i></div><div class="cell"><b data-u="s">--</b><i>seg</i></div></div>
       <span class="acabou so-dobro">o Dobro acabou</span><span class="acabou so-congela">o preço de 2026 acabou</span>
@@ -1115,7 +1152,27 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
         <span class="alt-pay">Prefere Pix? <a data-cta="anual" href="https://chk.eduzz.com/KW8K727D01?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=card-anual-pix" rel="noopener">R$ 598,80 à vista</a>. Você escolhe a forma de pagar no checkout.</span>
       </div>
 
-      <div class="plan mensal rv">
+      <div class="plan anual rv so-2027">
+        <span class="badge bf">a melhor escolha</span>
+        <p class="tipo">Anual · 1 ano de acesso</p>
+        <p class="preco-num">R$&nbsp;59,90<small style="font-size:.42em;font-weight:500;opacity:.7">/mês</small></p>
+        <p class="preco-sub">12x no cartão, ou R$ 718,80 à vista no Pix</p>
+        <div class="bonus-pill"><span><b>Paga 8 meses e leva 12.</b> 1 ano no mensal daria R$&nbsp;1.078,80. No anual são R$&nbsp;718,80.</span></div>
+        <span class="dia"><span class="dia-conta">R$ 718,80 ÷ 365 dias</span> <span class="dia-res">= R$ 1,97 por dia</span></span>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do LIFE por 1 ano:</strong> aulas semanais, +100 gravadas, 12 módulos, planos alimentares, receitas e comunidade</span></li>
+          <li class="grupo" style="list-style:none">exclusivo do anual</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Módulos Shape Slim, Corrida, Yoga e Pilates</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Saúde mental e Psicologia · Foco e Produtividade</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Endocrinologia e Dermatologia</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>MasterClass exclusivas</li>
+        </ul>
+        <p class="card-garantia"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia. Se não for pra você, devolvemos 100%.</p>
+        <a class="btn" data-cta="anual" href="https://chk.eduzz.com/4h4j4ogc?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=card-anual" rel="noopener">QUERO O ANUAL</a>
+        <span class="alt-pay">Prefere Pix? <a data-cta="anual" href="https://chk.eduzz.com/4h4j4ogc?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=card-anual-pix" rel="noopener">R$ 718,80 à vista</a>. Você escolhe a forma de pagar no checkout.</span>
+      </div>
+
+      <div class="plan mensal rv so-congela">
         <p class="tipo">Anual · cobrado mês a mês</p>
         <p class="preco-num">R$&nbsp;49,90<small style="font-size:.42em;font-weight:500;opacity:.7">/mês</small></p>
         <p class="preco-sub">12 cobranças, uma por mês no cartão, sem ocupar o limite. Compromisso de 12 meses.</p>
@@ -1127,9 +1184,21 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
         <p class="mensal-nudge so-congela">O mesmo R$ 49,90 por mês e o mesmo preço de 2026 congelado. Muda só a forma de pagar: aqui a cobrança vem uma vez por mês.</p>
         <a class="btn ghost" data-cta="anual-mes" style="width:100%" href="https://chk.eduzz.com/cx7ozjzb?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=card-anual-mes" rel="noopener">quero sem ocupar o limite</a>
       </div>
+
+      <div class="plan mensal rv so-2027">
+        <p class="tipo">Anual · cobrado mês a mês</p>
+        <p class="preco-num">R$&nbsp;59,90<small style="font-size:.42em;font-weight:500;opacity:.7">/mês</small></p>
+        <p class="preco-sub">12 cobranças, uma por mês no cartão, sem ocupar o limite. Compromisso de 12 meses.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Tudo do LIFE por 1 ano, com os módulos exclusivos</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Aulas, 12 módulos, planos e comunidade</li>
+        </ul>
+        <p class="mensal-nudge">O mesmo R$ 59,90 por mês do anual. Muda só a forma de pagar: aqui a cobrança vem uma vez por mês.</p>
+        <a class="btn ghost" data-cta="anual-mes" style="width:100%" href="https://chk.eduzz.com/dwnkoc2l?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=card-anual-mes" rel="noopener">quero sem ocupar o limite</a>
+      </div>
     </div>
 
-    <p class="mensal-link rv">Só quer conhecer primeiro? <a data-cta="mensal" href="https://chk.eduzz.com/6pwwuowp?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=link-mensal" rel="noopener">Mensal por R$ 69,90</a></p>
+    <p class="mensal-link rv">Só quer conhecer primeiro? <a class="so-congela" data-cta="mensal" href="https://chk.eduzz.com/6pwwuowp?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=link-mensal" rel="noopener">Mensal por R$ 69,90</a><a class="so-2027" data-cta="mensal" href="https://chk.eduzz.com/w2h42ron?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=link-mensal" rel="noopener">Mensal por R$ 89,90</a></p>
 
     <div class="garantia rv">
       <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -1153,12 +1222,16 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
         <div class="resp"><div><p>Dá! O seu treino personalizado leva em conta onde você treina, quantos dias você tem e se sente alguma dor ou lesão: tem opção pra treinar em casa e pra academia.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">E se eu pagar e não usar?<span class="pm">+</span></button>
         <div class="resp"><div><p>Você tem 7 dias de garantia incondicional pra conhecer tudo por dentro. E depois, a comunidade e as aulas semanais existem justamente pra te manter constante. É bem diferente de tentar sozinha.</p></div></div></div>
-      <div class="faq rv"><button aria-expanded="false">O que quer dizer “congelar o preço”?<span class="pm">+</span></button>
+      <div class="faq rv so-congela"><button aria-expanded="false">O que quer dizer “congelar o preço”?<span class="pm">+</span></button>
         <div class="resp"><div><p>Em 2027 o LIFE vai subir de preço. Quem entra até 31/12 fica com o valor de 2026: R$ 49,90 por mês durante os 12 meses do plano, sem pagar o aumento. A partir de 1º de janeiro, quem entrar já paga o preço novo.</p></div></div></div>
+      <div class="faq rv so-2027"><button aria-expanded="false">Vale mais a pena o mensal ou o anual?<span class="pm">+</span></button>
+        <div class="resp"><div><p>No anual você paga 8 meses e leva 12: são 12x de R$ 59,90 (ou R$ 718,80 à vista no Pix), com 1 ano de acesso e os módulos exclusivos. O mensal custa R$ 89,90, tem a base do LIFE e é para quem quer conhecer primeiro: você cancela quando quiser, sem multa.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">Como eu acesso? Tem aplicativo?<span class="pm">+</span></button>
         <div class="resp"><div><p>Você acessa pelo site, no celular ou no computador, e ele funciona como um app. O acesso chega no seu e-mail logo depois da compra, e o nosso time te chama no WhatsApp pra te ajudar a dar os primeiros passos.</p></div></div></div>
-      <div class="faq rv"><button aria-expanded="false">Qual a diferença entre o anual e o anual mês a mês?<span class="pm">+</span></button>
+      <div class="faq rv so-congela"><button aria-expanded="false">Qual a diferença entre o anual e o anual mês a mês?<span class="pm">+</span></button>
         <div class="resp"><div><p>Os dois custam R$ 49,90 por mês, valem 1 ano e têm o preço de 2026 congelado. No anual você paga R$ 598,80 em 12x no cartão (parcelado, ocupa o limite) ou à vista no Pix. No anual mês a mês a cobrança vem uma vez por mês no cartão, sem ocupar o limite, com compromisso de 12 meses.</p></div></div></div>
+      <div class="faq rv so-2027"><button aria-expanded="false">Qual a diferença entre o anual e o anual mês a mês?<span class="pm">+</span></button>
+        <div class="resp"><div><p>Os dois custam R$ 59,90 por mês e valem 1 ano. No anual você paga R$ 718,80 em 12x no cartão (parcelado, ocupa o limite) ou à vista no Pix. No anual mês a mês a cobrança vem uma vez por mês no cartão, sem ocupar o limite, com compromisso de 12 meses.</p></div></div></div>
       <div class="faq rv"><button aria-expanded="false">Tem suporte? Consigo cancelar?<span class="pm">+</span></button>
         <div class="resp"><div><p>Tem suporte sim, e você nunca fica sem resposta. Nos primeiros 7 dias você pode cancelar com devolução de 100% do valor, sem burocracia. Depois disso, vale a regra do plano que você escolheu, explicada no checkout.</p></div></div></div>
     </div>
@@ -1169,11 +1242,14 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
   <div class="neve" aria-hidden="true"></div>
   <div class="wrap">
     <img class="bfly rv" src="https://palomamoraesnutri.com.br/wp-content/uploads/2024/02/Simbolo-sem-fundo-Life-metodo-plm.png" alt="" width="64" height="64">
-    <h2 class="rv">Chegue em janeiro com <em>tudo pronto</em>.</h2>
+    <h2 class="rv so-congela">Chegue em janeiro com <em>tudo pronto</em>.</h2>
+    <h2 class="rv so-2027">Comece hoje com <em>tudo pronto</em>.</h2>
     <p class="rv so-dobro">LIFE em Dobro: 12x de R$ 49,90 e 2 anos de acesso. Só até domingo, 13/12.</p>
     <p class="rv so-congela">Entra em dezembro e congela R$ 49,90 por mês. Em 2027 sobe. Só até 31/12.</p>
+    <p class="rv so-2027">Anual em 12x de R$ 59,90. Menos de R$ 2 por dia, com 7 dias de garantia.</p>
     <a class="btn rv so-dobro" data-cta="dobro" href="https://chk.eduzz.com/G96V2NRA01?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=dezembro&amp;utm_content=cta-final-dobro" rel="noopener">QUERO O LIFE EM DOBRO</a>
     <a class="btn rv so-congela" data-cta="anual" href="https://chk.eduzz.com/KW8K727D01?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=cta-final" rel="noopener">QUERO CONGELAR MEU PREÇO</a>
+    <a class="btn rv so-2027" data-cta="anual" href="https://chk.eduzz.com/4h4j4ogc?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=cta-final" rel="noopener">QUERO COMEÇAR AGORA</a>
     <a class="alt rv" href="#planos">ver as opções</a>
     <div class="selo-mini rv">
       <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -1188,15 +1264,17 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
     <span>Este produto não substitui acompanhamento médico ou nutricional individual.</span>
     <span class="credenciais" style="font-size:13px">Nutricionista responsável: Beatriz Ossovski Barros, CRN-1/29445/P · Educação física: Thaís Macedo, CREF 012705-G/DF</span>
     <span><a href="https://palomamoraesnutri.com.br" rel="noopener">palomamoraesnutri.com.br</a></span>
-    <span style="opacity:.55">Preço de 2026 · válido para quem entrar até 31/12/2026 às 23h59</span>
+    <span class="so-congela" style="opacity:.55">Preço de 2026 · válido para quem entrar até 31/12/2026 às 23h59</span>
   </div>
 </footer>
 
 <div class="sticky-cta" id="stickyCta">
   <div class="p so-dobro"><b>LIFE em Dobro</b>2 anos por 12x de R$ 49,90 · até domingo</div>
   <div class="p so-congela"><b>R$ 49,90/mês congelado</b>preço de 2026 · até 31/12</div>
+  <div class="p so-2027"><b>12x de R$ 59,90</b>anual · menos de R$ 2 por dia</div>
   <a class="btn so-dobro" data-cta="dobro" href="https://chk.eduzz.com/G96V2NRA01?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=dezembro&amp;utm_content=sticky-dobro" rel="noopener">QUERO O DOBRO</a>
   <a class="btn so-congela" data-cta="anual" href="https://chk.eduzz.com/KW8K727D01?utm_source=ads&utm_medium=landing-x&utm_campaign=dezembro&utm_content=sticky" rel="noopener">CONGELAR MEU PREÇO</a>
+  <a class="btn so-2027" data-cta="anual" href="https://chk.eduzz.com/4h4j4ogc?utm_source=ads&amp;utm_medium=landing-x&amp;utm_campaign=janeiro&amp;utm_content=sticky" rel="noopener">QUERO O ANUAL</a>
 </div>
 
 <script>
@@ -1615,11 +1693,11 @@ if(Date.now()<new Date('2026-12-13T23:59:59-03:00').getTime())document.documentE
   document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="eduzz.com"]'):null;if(a)ss('lf_chk',String(Date.now()));},true);
   function mostrar(){
     if(ss('lf_aj'))return;ss('lf_aj','1');
-    var lim=document.querySelector('a[data-cta="anual-mes"]');var hl='';
+    var n27=document.documentElement.classList.contains('ano27');var lim=document.querySelector((n27?'.so-2027':'.so-congela')+' a[data-cta="anual-mes"]');var hl='';
     if(lim){try{var u=new URL(lim.href);u.searchParams.set('utm_content','ajuda-limite');hl=u.toString();}catch(e){}}
     var d=document.createElement('div');d.className='ajuda-pg';d.setAttribute('role','dialog');d.setAttribute('aria-label','Ajuda no pagamento');
     d.innerHTML='<button class="x" aria-label="Fechar">×</button><p><b>Travou no pagamento?</b>Dá pra fazer sem ocupar o limite do cartão, ou a gente te ajuda pelo WhatsApp.</p><div class="acoes">'+
-      (hl?'<a class="a1" href="'+hl+'" rel="noopener">12x de R$ 49,90 sem ocupar o limite</a>':'')+
+      (hl?'<a class="a1" href="'+hl+'" rel="noopener">12x de R$ '+(n27?'59,90':'49,90')+' sem ocupar o limite</a>':'')+
       '<a class="a2" href="'+wa('Vim do site e travei no pagamento 🩷')+'" target="_blank" rel="noopener">Falar com o time no WhatsApp</a></div>';
     document.body.appendChild(d);
     requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('on');});});
