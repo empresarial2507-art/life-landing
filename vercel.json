@@ -1,0 +1,49 @@
+{
+  "redirects": [
+    {
+      "source": "/lp/pedro",
+      "destination": "/black.html?utm_source=pedro&utm_medium=lp&utm_campaign=organico",
+      "permanent": false
+    },
+    {
+      "source": "/lp/pedro-anuncio",
+      "destination": "/black.html?utm_source=pedro&utm_medium=lp&utm_campaign=anuncio",
+      "permanent": false
+    },
+    {
+      "source": "/lp/giulia",
+      "destination": "/black.html?utm_source=giulia&utm_medium=lp&utm_campaign=organico",
+      "permanent": false
+    },
+    {
+      "source": "/lp/giulia-anuncio",
+      "destination": "/black.html?utm_source=giulia&utm_medium=lp&utm_campaign=anuncio",
+      "permanent": false
+    },
+    {
+      "source": "/lp/natan",
+      "destination": "/black.html?utm_source=natan&utm_medium=lp&utm_campaign=organico",
+      "permanent": false
+    },
+    {
+      "source": "/lp/natan-anuncio",
+      "destination": "/black.html?utm_source=natan&utm_medium=lp&utm_campaign=anuncio",
+      "permanent": false
+    },
+    {
+      "source": "/lp/anna",
+      "destination": "/black.html?utm_source=anna&utm_medium=lp&utm_campaign=recuperacao",
+      "permanent": false
+    },
+    {
+      "source": "/lp/bia",
+      "destination": "/black.html?utm_source=bia&utm_medium=lp&utm_campaign=recuperacao",
+      "permanent": false
+    },
+    {
+      "source": "/lp/natalia",
+      "destination": "/black.html?utm_source=natalia&utm_medium=lp&utm_campaign=exp017",
+      "permanent": false
+    }
+  ]
+}
